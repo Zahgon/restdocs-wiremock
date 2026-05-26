@@ -9,3 +9,8 @@ build/
 out/
 bin/
 gradle.properties
+
+.aider*
+logs/
+.commit0_scripts/
+.github/workflows/
